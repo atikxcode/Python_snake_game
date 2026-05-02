@@ -1,0 +1,5 @@
+Atiq|430
+Nothing|170
+Atiq|120
+Player|50
+Player|0
